@@ -11,6 +11,7 @@ const dbConfig = {
   connectionLimit: 10,
   queueLimit: 0,
   dateStrings: true,
+  ...(process.env.DB_SSL === 'true' ? { ssl: { rejectUnauthorized: false } } : {}),
 };
 
 let pool;
