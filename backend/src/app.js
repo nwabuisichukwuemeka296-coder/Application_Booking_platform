@@ -16,7 +16,7 @@ const allowedOrigins = [
     .split(',')
     .map((o) => o.trim())
     .filter(Boolean),
-  ...(process.env.VERCEL_URL ? [`https://${process.env.VERCEL_URL}`] : []),
+  ...(process.env.CLIENT_URL_URL ? [`https://${process.env.CLIENT_URL}`] : []),
 ];
 
 app.use(
